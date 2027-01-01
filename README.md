@@ -1,100 +1,66 @@
+# Hi, I'm Rehan Shaik 👋
 
-# 👋 Hi, I'm Rehan Shaik
+### Aspiring Data Scientist | Python Developer | AI & ML Enthusiast
 
-### Aspiring Data Scientist | Python Developer | AI & Machine Learning Enthusiast
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Aspiring+Data+Scientist;Python+Developer;Data+Analytics+Enthusiast;Exploring+AI+%26+Machine+Learning;Always+Learning+and+Building!" />
+</p>
 
-I am a Computer Science and Engineering (Data Science) student passionate about transforming raw data into meaningful insights and building intelligent solutions using technology.
-
-I enjoy learning, experimenting with real-world datasets, developing AI-powered applications, and solving practical problems through programming.
+<p align="center">
+  <a href="https://rehan-shaik24.github.io/">🌐 My Portfolio Website</a> |
+  <a href="https://github.com/rehan-shaik24">💻 GitHub Profile</a>
+</p>
 
 ---
 
-## 🚀 About Me
+## 👨‍💻 About Me
 
-- 🎓 B.Tech – Computer Science and Engineering (Data Science)
-- 📊 Interested in Data Science, Data Analytics and Machine Learning
-- 🐍 Learning and building projects with Python
-- 📈 Exploring Excel, Data Cleaning and Data Visualization
-- 🤖 Interested in Artificial Intelligence and Predictive Analytics
-- 💡 Focused on building practical, real-world projects
-- 🎯 Career Goal: Data Scientist
+- 🎓 B.Tech Computer Science and Engineering (Data Science) student.
+- 🐍 Learning and building projects using Python.
+- 📊 Interested in Data Analytics and Data Science.
+- 🤖 Exploring Artificial Intelligence and Machine Learning.
+- 📈 Practising Excel and Power Query for data analysis.
+- 🚀 Passionate about learning new technologies and building real-world projects.
 
 ---
 
 ## 🛠️ Technical Skills
 
-### Programming Languages
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
-
-### Data Science & Analytics
-
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-![Power Query](https://img.shields.io/badge/Power_Query-217346?style=for-the-badge&logo=microsoftpowerpoint&logoColor=white)
-
-### Database & Tools
-
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+| Category | Skills |
+|---|---|
+| Programming | Python, R |
+| Data Analysis | Pandas, NumPy, Excel |
+| Data Cleaning | Excel, Power Query |
+| Database | SQL (Learning) |
+| Tools | VS Code, Jupyter Notebook |
+| Version Control | Git, GitHub |
+| Other Interests | AI, Machine Learning |
 
 ---
 
-## 💻 Featured Projects
+## 🚀 Featured Projects
 
 ### 1. CYBER NEXUS AI
 
-AI-powered cybersecurity monitoring platform.
+AI-powered cybersecurity monitoring project exploring real-time threat detection and security analysis.
 
-- Real-time security monitoring dashboard.
-- Threat detection and security event analysis.
-- Backend API using Python and FastAPI.
+**Technologies:** Python, FastAPI, React
 
 ### 2. AI Smart City Digital Twin
 
-An interactive smart-city visualization project.
+A smart city digital twin project exploring 2D/3D city visualization and urban monitoring.
 
-- Digital representation of an urban environment.
-- Exploration of traffic, population and environmental data.
-- Interactive 2D/3D visualization concepts.
-
-### 3. Human-Friendly Interactive Compiler
-
-An educational compiler project.
-
-- Interactive programming environment.
-- Compiler error explanations.
-- Exploring C and Python programming support.
-
-### 4. Employee Management System
-
-A software project for employee information management.
-
-- Employee record management.
-- Organized information handling.
-- Database-driven application concepts.
-
-### 5. Data Analytics Projects
-
-Practical data analysis and Excel projects.
-
-- Data cleaning and preprocessing.
-- Exploratory Data Analysis (EDA).
-- Data transformation and visualization.
+**Technologies:** React, JavaScript, Vite
 
 ---
 
 ## 📚 Currently Learning
 
-- Python for Data Science
-- SQL and Database Management
+- Python Programming
 - Advanced Excel and Power Query
+- SQL and Database Management
 - Statistics for Data Science
-- Exploratory Data Analysis
+- Exploratory Data Analysis (EDA)
 - Machine Learning
 - Data Visualization
 
@@ -102,22 +68,20 @@ Practical data analysis and Excel projects.
 
 ## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=rehan-shaik24&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=rehan-shaik24&layout=compact&theme=tokyonight&hide_border=true)
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=rehan-shaik24&show_icons=true&theme=tokyonight" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rehan-shaik24&layout=compact&theme=tokyonight" height="165" />
+</p>
 
 ---
 
 ## 🤝 Connect With Me
 
-[![GitHub](https://img.shields.io/badge/GitHub-Rehan_Shaik-181717?style=for-the-badge&logo=github)](https://github.com/rehan-shaik24)
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](YOUR_PUBLIC_LINKEDIN_URL)
+- GitHub: https://github.com/rehan-shaik24
+- Portfolio: https://rehan-shaik24.github.io/
 
 ---
 
-## 💡 My Philosophy
-
-**"Learn continuously. Build practically. Improve every day."**
-
-⭐ Thanks for visiting my GitHub profile!
+<p align="center">
+  <b>Learn Continuously. Build Practically. Improve Every Day. 🚀</b>
+</p>
